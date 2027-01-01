@@ -1,0 +1,370 @@
+/*
+ * Platform: GeeksforGeeks
+ * Problem: Python Interview Questions and Answers
+ * URL: https://www.geeksforgeeks.org/python/python-interview-questions/
+ * Language: x = 10 # x is an integer x = "Hello" # Now x is a string
+ * Difficulty: Unknown
+ * Topics: Data Science 360 CourseExplore, Data Science 360 Course, Explore
+ * Runtime: . S
+ * Memory: N/A
+ * Synced: 2027-01-01T07:58:03.264Z
+ */
+
+# Mutable example
+a = [1, 2, 3]
+a.append(4)
+print(a)        
+​
+# Immutable example
+s = "Hello"
+s = s + " World"
+print(s)
+a = [1, 2, 3]
+b = [1, 2, 3]
+c = a
+​
+print(a == b)
+print(a is b)
+print(a is c)
+print(5//2)
+print(5/2)
+import math
+​
+n = 3.7
+F_num = math.floor(n)
+​
+print(F_num)
+# List
+numbers = [10, 20, 30]
+print(numbers[1])   
+​
+# Dictionary
+student = {"name": "Emma", "marks": 95}
+print(student["name"])
+from array import array
+arr = array('i', [1, 2, 3, 4])  # Array of integers
+print(arr)
+a = [1, 'hello', 3.14, [1, 2, 3]]
+print(a)
+for i in range(5):
+    print(i)
+    
+print()
+​
+c = 0
+while c < 5:
+    print(c)
+    c += 1
+s1 = 'GeeksforGeeks'
+s2 = lambda func: func.upper()
+print(s2(s1))
+from functools import reduce
+​
+numbers = [1,2,3,4]
+print(list(map(lambda x: x*2, numbers)))
+print(list(filter(lambda x: x%2==0, numbers)))
+print(reduce(lambda x,y:x+y, numbers))
+def add(x, y):
+    return x + y
+​
+def apply_func(func, a, b):
+    return func(a, b)
+​
+print(apply_func(add, 3, 5))
+def fun(*argv):
+    for arg in argv:
+        print(arg)
+​
+fun('Hello', 'Welcome', 'to', 'GeeksforGeeks')
+def fun(**kwargs):
+    for k, val in kwargs.items():
+        print("%s == %s" % (k, val))
+​
+fun(s1='Geeks', s2='for', s3='Geeks')
+def call_by_val(x):
+    x = x * 2
+    return x
+​
+def call_by_ref(b):
+    b.append("D")
+    return b
+​
+a = ["E"]
+num = 6
+​
+updated_num = call_by_val(num)
+updated_list = call_by_ref(a)
+print("Updated value after call_by_val:", updated_num)
+print("Updated list after call_by_ref:", updated_list)
+x = "Global"
+​
+def outer():
+    x = "Enclosing"
+​
+    def inner():
+        x = "Local"
+        print(x)
+​
+    inner()
+​
+outer()
+count = 0
+​
+def increment():
+    global count
+    count += 1
+​
+increment()
+print(count)
+def outer():
+    x = 10
+​
+    def inner():
+        nonlocal x
+        x += 5
+​
+    inner()
+    print(x)
+​
+outer()
+def add(a, b):
+    """Return the sum of two numbers."""
+    return a + b
+​
+print(add.__doc__)
+help(add)
+a = [1, 2, 3]
+b = [4, 5, 6]
+res = a + b
+print(res)
+a = [1, 2, 3]
+b = [4, 5, 6]
+a.extend(b)
+print(a)
+a = [1,2]
+a.append([3,4])
+print(a)
+​
+b = [1,2]
+b.extend([3,4])
+print(b)
+num = [10,20,30,40]
+num.remove(20)
+num.pop()
+del num[0]
+print(num)
+a = [2,3,4,5]
+res = [val ** 2 for val in a]
+print(res)
+n = 10
+try:
+    res = n / 0  # Raises ZeroDivisionError
+​
+except ZeroDivisionError:
+    print("Can't be divided by zero!")
+​
+finally:
+    print("Execution completed.")
+import math
+print(math.sqrt(16))
+def greet():
+    print("Hello")
+​
+if __name__ == "__main__":
+    greet()
+l = [10, 20, 30, 40, 50]
+res = slice(1, 4)
+print(l[res])
+keys = ['a', 'b', 'c', 'd', 'e']
+values = [1, 2, 3, 4, 5]
+d = {k: v for k, v in zip(keys, values)}
+print(d)
+s = "GFG"
+it = iter(s)
+​
+print(next(it))
+print(next(it))
+print(next(it))
+class Student:
+​
+    def __init__(self, name):
+        self.name = name
+​
+    def __str__(self):
+        return self.name
+​
+s = Student("Alice")
+print(s)
+def fun(max):
+    cnt = 1
+    while cnt <= max:
+        yield cnt
+        cnt += 1
+​
+ctr = fun(5)
+for n in ctr:
+    print(n)
+num = [3,1,2]
+​
+print(sorted(num))
+print(num)
+​
+num.sort()
+print(num)
+class A:
+    def method_a(self):
+        print("Method from class A")
+​
+class B:
+    def method_b(self):
+        print("Method from class B")
+​
+class C(A, B):
+    pass
+​
+obj = C()
+obj.method_a()
+obj.method_b()
+class A:
+    pass
+​
+class B(A):
+    pass
+​
+class C(B):
+    pass
+​
+print(C.mro())
+class Animal:
+​
+    def __init__(self):
+        print("Animal")
+​
+class Dog(Animal):
+​
+    def __init__(self):
+        super().__init__()
+        print("Dog")
+​
+Dog()
+class Animal:
+    def sound(self):
+        print("Some sound")
+​
+class Dog(Animal):
+    def sound(self):
+        print("Bark")
+​
+class Cat(Animal):
+    def sound(self):
+        print("Meow")
+​
+for animal in [Dog(), Cat()]:
+    animal.sound()
+from abc import ABC, abstractmethod
+​
+class Shape(ABC):
+    @abstractmethod
+    def area(self):
+        pass
+​
+class Circle(Shape):
+    def area(self):
+        return 3.14 * 5 * 5
+​
+c = Circle()
+print(c.area())
+import pdb
+x = 5
+pdb.set_trace()  # Debugger starts here
+print(x)
+import logging
+logging.basicConfig(level=logging.DEBUG)
+logging.debug("This is a debug message")
+names = ['Hiro', 'Mila', 'Tariq']
+scores = [88, 94]
+res = zip(names, scores)
+print(list(res))
+from datetime import datetime
+print("Current time is:", datetime.now())
+class MyClass:
+    def __init__(self, value):
+        self.value = value  # Initialize object attribute
+​
+    def display(self):
+        print(f"Value: {self.value}")
+​
+obj = MyClass(10)
+obj.display()
+class Student:
+    def __init__(self):
+        # Public
+        self.name = "Mike"          
+        # Protected
+        self._roll_no = 101         
+        # Private
+        self.__marks = 95            
+​
+obj = Student()
+print(obj.name)      
+print(obj._roll_no)
+print(obj._Student__marks)
+class Student:
+    school = "ABC School"
+​
+    def display(self, name):
+        print(f"Student Name: {name}")
+​
+    @classmethod
+    def show_school(cls):
+        print(f"School: {cls.school}")
+​
+    @staticmethod
+    def is_adult(age):
+        return age >= 18
+​
+s = Student()
+s.display("Kevin")
+Student.show_school()
+print(Student.is_adult(20))
+try:
+    raise ExceptionGroup(
+        "Example ExceptionGroup",
+        [
+            TypeError("Example TypeError"),
+            ValueError("Example ValueError"),
+            KeyError("Example KeyError"),
+            AttributeError("Example AttributeError"),
+        ]
+    )
+except* TypeError:
+    print("Handled TypeError")
+except* ValueError:
+    print("Handled ValueError")
+except* (KeyError, AttributeError):
+    print("Handled KeyError and AttributeError")
+with open("sample.txt", "r") as file:
+    data = file.read()
+import asyncio
+​
+async def greet():
+    print("Hello")
+​
+asyncio.run(greet())
+numbers = [1, 2, 3, 4, 5]
+​
+while (n := len(numbers)) > 0:
+    print(numbers.pop())
+value = 2
+​
+match value:
+    case 1:
+        result = "one"
+    case 2:
+        result = "two"
+    case 3:
+        result = "three"
+    case _:
+        result = "unknown"
+​
+print(result)
