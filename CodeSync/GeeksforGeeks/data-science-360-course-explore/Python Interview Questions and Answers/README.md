@@ -11,7 +11,7 @@
 | Runtime | . S |
 | Memory | N/A |
 | Problem URL | [Link](https://www.geeksforgeeks.org/python/python-interview-questions/) |
-| Synced | 2027-01-01T11:35:43.528Z |
+| Synced | 2027-01-01T11:36:43.531Z |
 
 ## Problem Statement
 
