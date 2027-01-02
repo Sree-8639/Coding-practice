@@ -11,7 +11,7 @@
 | Runtime | N/A |
 | Memory | N/A |
 | Problem URL | [Link](https://www.geeksforgeeks.org/dsa/tcs-nqt-preparation-sheet-2026-aptitude-verbal-coding-questions/) |
-| Synced | 2027-01-02T16:30:04.448Z |
+| Synced | 2027-01-02T16:31:03.456Z |
 
 ## Problem Statement
 
